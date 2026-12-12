@@ -51,12 +51,6 @@ export default async function ToplulukPage({ params }: { params: Promise<{ lang:
 					<p className="mt-5 max-w-xl text-pretty text-[16.5px] leading-[1.68] text-text-mid">
 						{d.community.lead}
 					</p>
-					<a
-						href={SITE.themesRepo}
-						className="mt-8 inline-flex min-h-11 items-center gap-2 rounded-[3px] bg-accent px-5 py-3 text-[14.5px] font-medium text-accent-ink transition-opacity hover:opacity-90"
-					>
-						{d.community.cta}
-					</a>
 
 					<Link
 						href={`/${locale}/topluluk/konular/`}

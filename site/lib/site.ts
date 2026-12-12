@@ -12,7 +12,6 @@ export const SITE = {
 	version: "1.144.0",
 	releasedAt: "2026-10-29",
 	repo: "https://github.com/Talkdedsec/talkdedsec-code",
-	themesRepo: "https://github.com/Talkdedsec/talkdedsec-themes",
 } as const;
 
 /** Ölçümler gerçek: bu makinede, üretim build'i üzerinde alındı. /olcum sayfası yöntemi anlatır. */

@@ -561,7 +561,7 @@ body {
 /* ---- cinematic pass: one brand accent, display type, entrances, the eye before WebGL ---- */
 
 @theme {
-	--color-brand: #ffd600;
+	--color-brand: #b6ff00;
 	--color-brand-ink: #0b0b0c;
 }
 

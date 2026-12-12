@@ -53,9 +53,6 @@ export function SiteFooter({ locale }: { locale: Locale }) {
 						<Link href={`/${locale}/topluluk/konular/`} className={item}>
 							{d.forum.pageTitle}
 						</Link>
-						<a href={SITE.themesRepo} className={item}>
-							{d.footer.themes}
-						</a>
 					</div>
 				</nav>
 			</div>
