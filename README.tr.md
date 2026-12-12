@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Talkdedsec/talkdedsec-code/releases/latest"><img src="https://img.shields.io/github/v/release/Talkdedsec/talkdedsec-code?style=flat-square&color=FFD600&labelColor=1a1a1a" alt="Son sürüm"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/lisans-MIT-FFD600?style=flat-square&labelColor=1a1a1a" alt="MIT lisansı"></a>
-  <img src="https://img.shields.io/badge/platform-Windows%20x64-FFD600?style=flat-square&labelColor=1a1a1a" alt="Windows x64">
-  <a href="https://talkdedsec.github.io/talkdedsec-code/"><img src="https://img.shields.io/badge/site-talkdedsec.github.io-FFD600?style=flat-square&labelColor=1a1a1a" alt="Web sitesi"></a>
+  <a href="https://github.com/Talkdedsec/talkdedsec-code/releases/latest"><img src="https://img.shields.io/github/v/release/Talkdedsec/talkdedsec-code?style=flat-square&color=B6FF00&labelColor=1a1a1a" alt="Son sürüm"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/lisans-MIT-B6FF00?style=flat-square&labelColor=1a1a1a" alt="MIT lisansı"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20x64-B6FF00?style=flat-square&labelColor=1a1a1a" alt="Windows x64">
+  <a href="https://talkdedsec.github.io/talkdedsec-code/"><img src="https://img.shields.io/badge/site-talkdedsec.github.io-B6FF00?style=flat-square&labelColor=1a1a1a" alt="Web sitesi"></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>Türkçe</b> · <a href="https://talkdedsec.com">talkdedsec.com</a></p>
