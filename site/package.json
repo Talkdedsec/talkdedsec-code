@@ -12,7 +12,7 @@
     "@monaco-editor/react": "^4.7.0",
     "@react-three/fiber": "^9.6.1",
     "monaco-editor": "^0.56.0",
-    "next": "16.2.12",
+    "next": "16.4.6",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "three": "^0.185.1"
@@ -26,5 +26,8 @@
     "tailwindcss": "^4",
     "typescript": "^5"
   },
-  "author": "Talkdedsec"
+  "author": "Talkdedsec",
+  "overrides": {
+    "dompurify": "3.5.1"
+  }
 }
