@@ -244,11 +244,6 @@ if (fs.existsSync(p('extensions/copilot/test/simulation/cache'))) {
 	changed.push('extensions/copilot/test/simulation/cache');
 }
 {
-	const f = '.gitignore';
-	const before = read(f);
-	save(f, before, /^CLAUDE\.md$/m.test(before) ? before : before.replace(/\n*$/, '\n\n# local agent notes\nCLAUDE.md\n'));
-}
-{
 	const f = 'LICENSE.txt';
 	const before = read(f);
 	save(f, before, before.includes('Talkdedsec') ? before : before.replace(/(Copyright \(c\) 2015 - present Microsoft Corporation)(\r?\n)/, `$1$2Copyright (c) ${new Date().getFullYear()} Talkdedsec$2`));

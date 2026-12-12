@@ -55,6 +55,3 @@ dist
 .v[0-9]*/
 # Local agent validation evidence
 .agent-validation/
-
-# local agent notes
-CLAUDE.md
